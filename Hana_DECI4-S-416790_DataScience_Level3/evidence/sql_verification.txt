@@ -1,0 +1,4 @@
+total_repositories: 52
+average_stars: 235817.1
+machine_matches: 2
+top10_rows: 10
